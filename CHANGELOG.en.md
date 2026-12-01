@@ -4,6 +4,12 @@
 
 ## [Unreleased]
 
+## [0.18.4] - 2026-12-01
+
+### Added
+
+- **Castlevania: Belmont's Curse**: play time (`playerSave.playTimeInSeconds`) is now editable on the Overview tab as hours / minutes / seconds or raw seconds; negative values are rejected
+
 ## [0.18.3] - 2026-11-30
 
 ### Changed
