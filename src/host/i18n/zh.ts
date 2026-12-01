@@ -344,7 +344,14 @@ export const zh: MessageTree = {
     overview: {
       version: '存档版本',
       saveDate: '保存时间',
-      playTime: '游戏时长（秒）'
+      playTime: '游戏时长（秒）',
+      playTimeEdit: '游戏时长',
+      hours: '时',
+      minutes: '分',
+      seconds: '秒',
+      playTimeRaw: '原始值（秒）',
+      playTimeHint:
+        '修改的是 playerSave.playTimeInSeconds，即游戏内显示的时长。Steam 库里的「已游玩时间」由 Steam 自己记录，不在存档里，这里改不了。'
     },
     character: {
       playerId: '角色 ID',
