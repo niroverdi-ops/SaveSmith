@@ -346,7 +346,14 @@ export const en: MessageTree = {
     overview: {
       version: 'Save version',
       saveDate: 'Saved at',
-      playTime: 'Play time (seconds)'
+      playTime: 'Play time (seconds)',
+      playTimeEdit: 'Play time',
+      hours: 'h',
+      minutes: 'm',
+      seconds: 's',
+      playTimeRaw: 'Raw value (seconds)',
+      playTimeHint:
+        'Edits playerSave.playTimeInSeconds — the play time shown in-game. Steam\'s own "hours played" counter is tracked by Steam, not the save, and cannot be changed here.'
     },
     character: {
       playerId: 'Character ID',
