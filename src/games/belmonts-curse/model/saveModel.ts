@@ -118,3 +118,17 @@ export function setPlayerScalar(
   }
   playerSave[key] = value
 }
+
+/**
+ * Overwrite `playerSave.playTimeInSeconds` (float seconds, shown on the save slot / pause menu).
+ * Non-finite or negative input is ignored so a bad keystroke can't corrupt the save.
+ */
+export function setPlayTimeSeconds(state: BelmontsCurseState, seconds: number): void {
+  if (!Number.isFinite(seconds) || seconds < 0) return
+  const playerSave = state.raw.playerSave
+  if (!isRecord(playerSave)) {
+    throw new ModuleError('MISSING_FIELD', ['playerSave'])
+  }
+  playerSave.playTimeInSeconds = seconds
+  state.player.playTimeInSeconds = seconds
+}
